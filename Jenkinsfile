@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -12,7 +13,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Checking Python application'
-                bat '"C:\\Users\\HP\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe" app.py'
+                bat 'python -m py_compile app.py'
             }
         }
 
